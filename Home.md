@@ -19,6 +19,6 @@ If you want to see the program in action without getting into the nitty-gritty o
 * Back on the main window, press "Start" on the left side, just below "File."
 * Start the simulation by pressing "Pause."
 
-Then, simply watch it play out. If you want to see it again after it goes to completion (the grid turns completely from black to white), press "Reset" then "Start" then "Pause" again.
+Then, simply watch it play out. If you want to see it again after it goes to completion (the grid turns completely from black to white), first press "Pause, then "Reset," "Start," then "Pause" again.
 
 When you're ready to go into greater detail, look at the options on the right side of the page and choose what you're most interested in.
