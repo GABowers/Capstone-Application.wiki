@@ -1,0 +1,1 @@
+Broadly defined, a cellular automaton is a grid of cells where different types of agents can occupy those cells, with each agent type acting in its own manner, with all agents of the same type acting in the same manner. Time and space are discrete.
