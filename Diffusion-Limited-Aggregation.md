@@ -4,10 +4,10 @@ The DLA process begins by placing a single agent in the center of the grid, then
 
 * If the last agent added is immobile, add a new agent.
 * If not:
-    * Perform random walk (move in one of 4 cardinal directions--there's an equal chance for each)
-    * Check von Neumann neighborhood for immobile agents
-    * If there are no neighboring immobile agents, restart loop
-    * If there are neighboring immobile agents, stop and become immobile
+  * Perform random walk (move in one of 4 cardinal directions--there's an equal chance for each)
+  * Check von Neumann neighborhood for immobile agents
+  * If there are no neighboring immobile agents, restart loop
+  * If there are neighboring immobile agents, stop and become immobile
 
 The process above loops for infinity, or until you tell it to stop (either through a manual pause, or auto-reset/auto-pause).
 
