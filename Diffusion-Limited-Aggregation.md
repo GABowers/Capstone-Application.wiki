@@ -13,4 +13,4 @@ The process above loops for infinity, or until you tell it to stop (either throu
 
 Initially, the moving agents have to go to the very middle of the grid to "find" immobile agents to attach to. However, as time passes and the cluster grows larger, it becomes easier for roving mobile agents to reach the outer areas of the cluster. As a result, fractal "strands" will be formed.
 
-See [the wikipedia page](https://en.wikipedia.org/wiki/Diffusion-limited_aggregation) for a slightly more detailed explanation.
+See [the wikipedia page](https://wikipedia.org/wiki/Diffusion-limited_aggregation) for a slightly more detailed explanation.
