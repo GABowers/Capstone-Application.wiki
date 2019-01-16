@@ -1,0 +1,16 @@
+Capstone allows one to incorporate neighborhoods into state calculations. While the example on the main page just involves a single probability applied at any point in time, you can also check a cell's neighborhood of surrounding cells and adjust the probability based on that information. Capstone allows for several neighborhood types:
+
+* von Neumann: 4 surrounding cells in the cardinal directions
+* Moore: 4 diagonal cells in addition to the von Neumann neighborhood (for 8 total)
+* Extended vN: Moore neighborhood, in addition to 4 cells in the cardinal directions in the second "layer" or "row" beyond the first group in direct contact with the cell of interest
+* Custom: Select specific neighboring cells (such as only the cells directly above and below, or only the cells above and to the right of the cell of interest)
+
+You must of course enter new probabilities for a cell with 0 neighbors, 1 neighbors, 2, 3, etc. These probabilities are **additive**, meaning that if you enter 0.01, 0.02, 0.03, 0.04, 0.05 for a cell with 0, 1, 2, 3, and 4 neighbors, and if that cell has 4 neighbors, the probability of change will be 0.01 + 0.02 + 0.03 + 0.04 + 0.05 = 0.15. You can also use **negative** probabilities (such that a change becomes _less_ likely when surrounding neighbors are active).
+
+These probability calculations are general, meaning that if only one out of 4 neighbors are active, it doesn't matter what position that active neighbor is in. It could be any one of the 4 positions--it's still going to increase your probability by 0.02 (to continue the previous example). **However**, the custom neighborhood works differently. Not only do you specify the specific neighboring cells to use, but at the same time you choose the probability increase for that specific cell. This means you could set the cell above your center cell to increase the probability by 0.05, while setting the one below to -0.02.
+
+Capstone also allows you to determine probabilities for neighbors of different states. As an example, if you had a 3-state system, you could allow neighbors of state 2 to increase the probability of a cell changing to state 2 (and neighbors of state 3 increasing probability of change to state 3). You might also do the opposite, with neighbors of state 2 increasing probability of change to state 3 (and visa versa).
+
+All of these options are very powerful, so it's important to think about what specifically you're trying to represent in your system when using them.
+
+A simple example of one of these options in play (broadly called neighbor effects) can be tested by following the same set of actions as in the quick start on the main page, but instead of leaving all drop-down options the way they are (on the "State 1" tab in the New Model Dialog), change the second one to von Neumann. Then, for the last 5 input fields, enter 0.01, 0.02, 0.03, 0.04, and 0.05. You'll find the growth of the system to be a lot faster than before, and you can see little clusters forming as a result of the neighbor effects.
