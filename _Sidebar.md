@@ -1,5 +1,5 @@
 # Quick Start
-Cellular Automata
+# Cellular Automata
 ## What is a Cellular Automaton?
 ## Neighborhoods
 # Templates
