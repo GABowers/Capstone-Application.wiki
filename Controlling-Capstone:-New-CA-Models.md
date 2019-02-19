@@ -24,4 +24,4 @@ Advanced settings - This group of settings is currently unimplemented, but will 
 
 Sticking probability - This defines what happens when a mobile agent interacts with another agent of a given state. Each (subsequent) iteration this value is used to determine the agent's ability to once again start moving, as opposed to remaining attached to that other agent.
 
-Note: The input fields in the image above use "probability," not "percentage." A probability of 0.90 means that 90% of the time, the agent will act in a given manner.
+Note: The input fields in the image above use "probability," not "percentage." A probability of 0.90 means that roughly 90% of the time, the agent will act in a given manner.
