@@ -1,6 +1,6 @@
 The image below is of the main window for Capstone. We'll go through each of the available options.
 
-![Capstone main window](https://github.com/GABowers/Capstone-Application/blob/master/Capstone%20Application_2019-02-18_17-51-07.png)
+![Capstone main window](https://github.com/GABowers/Capstone-Application/blob/master/Documenation%20Images/Capstone%20Application_2019-02-18_17-51-07.png)
 
 File - Make program-wide changes. Largely unused for now, but will allow you to save or load specific simulation configurations, and edit program-wide settings.
 
