@@ -1,6 +1,6 @@
 As before, we'll go through all of the options available, this time when you select CA>New Model Dialog in the main window.
 
-![New Model Dialog main tab](https://github.com/GABowers/Capstone-Application/blob/master/Documenation%20Images/Capstone%20Application_2019-02-18_17-51-07.png)
+![New Model Dialog main tab](https://github.com/GABowers/Capstone-Application/blob/master/Documenation%20Images/Capstone%20Application_2019-02-18_18-33-40.png)
 
 Template - Select a template to use. For more information, see the [Templates](https://github.com/GABowers/Capstone-Application/wiki/Templates) page. Leaving this as None will follow the path below.
 
@@ -12,7 +12,7 @@ Grid Size (Vertical) - Set how many rows the grid has.
 
 After setting the above information and clicking Next Tab, the following page appears:
 
-![New Model Dialog state tab](https://github.com/GABowers/Capstone-Application/blob/master/Capstone%20Application_2019-02-18_18-34-40.png)
+![New Model Dialog state tab](https://github.com/GABowers/Capstone-Application/blob/master/Documenation%20Images/Capstone%20Application_2019-02-18_18-34-40.png)
 
 Most of these are already descriptive, but some more specific details will be outlined in a few cases.
 
